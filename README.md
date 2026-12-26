@@ -2,6 +2,8 @@
 
 Hamaad is a delivery management app for a local courier company. It has an operations dashboard for staff and a portal for the merchants who ship with them. The interface is in Arabic and runs right to left.
 
+**Live demo:** https://hamaad-logistics.vercel.app
+
 ## What you can do
 
 **Operations (`/admin`)**
