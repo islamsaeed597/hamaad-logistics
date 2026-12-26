@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --canvas: #F3F2EE;
+    --surface: #FFFFFF;
+    --surface-subtle: #F8F7F4;
+    --border-hairline: #E2DFD7;
+    --ink: #121316;
+    --ink-muted: #64676F;
+    --sidebar-bg: #121316;
+    --sidebar-border: #23252B;
+    --sidebar-ink: #F5F4F0;
+    --sidebar-muted: #8F939E;
+    --sidebar-active: #23252C;
+    --hero-bg: #121316;
+    --hero-ink: #F7F6F2;
+    --hero-muted: #9A9EA8;
+    --hero-bar-muted: #2E313A;
+    --accent: #E04826;
+    --accent-hover: #C83B1B;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #FCECE8;
+    --accent-soft-ink: #B93315;
+    --status-ok-bg: #E8F5EE;
+    --status-ok-ink: #146C43;
+    --status-warn-bg: #FEF3E2;
+    --status-warn-ink: #B45309;
+    --status-info-bg: #ECEFF5;
+    --status-info-ink: #253047;
+    --status-danger-bg: #FEECEB;
+    --status-danger-ink: #B42318;
+  }
+
+  .dark {
+    --canvas: #0B0C0E;
+    --surface: #13151A;
+    --surface-subtle: #1A1D24;
+    --border-hairline: #252932;
+    --ink: #F3F4F6;
+    --ink-muted: #9096A4;
+    --sidebar-bg: #0F1014;
+    --sidebar-border: #20232C;
+    --sidebar-ink: #F3F4F6;
+    --sidebar-muted: #828896;
+    --sidebar-active: #1E212B;
+    --hero-bg: #181B22;
+    --hero-ink: #F8FAFC;
+    --hero-muted: #94A3B8;
+    --hero-bar-muted: #2A2F3B;
+    --accent: #F05A38;
+    --accent-hover: #DE4926;
+    --accent-ink: #FFFFFF;
+    --accent-soft: #381812;
+    --accent-soft-ink: #FF9B82;
+    --status-ok-bg: #0D2B1F;
+    --status-ok-ink: #6EE7B7;
+    --status-warn-bg: #36220B;
+    --status-warn-ink: #FCD34D;
+    --status-info-bg: #1C2436;
+    --status-info-ink: #93C5FD;
+    --status-danger-bg: #3B1416;
+    --status-danger-ink: #FCA5A5;
+  }
+
+  * {
+    border-color: var(--border-hairline);
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    letter-spacing: 0;
+  }
+
+  .font-mono-num {
+    font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.leaflet-container {
+  font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  background-color: var(--surface-subtle);
+  z-index: 10;
+}
+
+.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(88%) saturate(80%);
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--surface) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border-hairline);
+  border-radius: 10px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14) !important;
+}
+
+.leaflet-popup-tip {
+  background: var(--surface) !important;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #121316 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-waybill {
+    box-shadow: none !important;
+    border: 1px solid #121316 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
