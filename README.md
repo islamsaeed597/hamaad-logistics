@@ -1,6 +1,6 @@
 # Hamaad Logistics
 
-Hamaad is a delivery management app for a local courier company. It has an operations dashboard for staff and a portal for the merchants who ship with them. The interface is in Arabic and runs right to left.
+Hamaad is a **Full Stack** delivery management platform for a local courier company, built with **React** on the frontend and **Firebase** (Cloud Firestore & Firebase Authentication) on the backend. It includes an operations dashboard for staff and a dedicated portal for partner merchants. The interface is in Arabic and runs right to left.
 
 **Live demo:** https://hamaad-logistics.vercel.app
 
@@ -10,38 +10,38 @@ Hamaad is a delivery management app for a local courier company. It has an opera
 
 - Create, search, update and delete shipments, and assign a courier to each one
 - Manage couriers and partner companies
-- See the fleet on a map
-- Read delivery and revenue charts
-- Set zone prices and extra fees
+- Follow the fleet on an interactive map
+- Review delivery and revenue analytics charts
+- Configure zone pricing and extra fees
 
 **Merchant portal (`/portal`)**
 
-- Request a shipment with the price worked out from zone, size and speed
-- Follow your shipments and edit the merchant profile
+- Request shipments with automatic pricing calculated from zone, package size and delivery speed
+- Track shipment statuses and manage the merchant profile
 
-Anyone can look up a waybill at `/track`. A button in the menu switches between the two sides, so no login is needed.
+Anyone can look up a waybill at `/track`.
 
-## Demo data
+## Architecture & Demo Mode
 
-Every name, number and order is made up. Your changes are saved in your own browser with `localStorage`, so other visitors never see them. **إعادة ضبط التجربة** in the bar at the top restores the original data.
+- **Backend:** Firebase (Cloud Firestore for real-time shipment statuses, couriers, zones, and merchant accounts, plus Firebase Authentication for role-based access between operations staff and merchants).
+- **Live Demo Sandbox:** The public preview uses isolated sample data stored locally in your browser with a quick switcher between the operations dashboard and merchant portal so visitors can explore both sides without signing in. Use **إعادة ضبط التجربة** in the top bar to reset the demo data.
 
-Courier positions on the map are sample points, not live tracking.
+## Tech Stack
 
-## Built with
+- **Frontend:** React 19, Vite, Tailwind CSS, React Router, Leaflet (OpenStreetMap), Recharts
+- **Backend:** Firebase (Cloud Firestore, Firebase Authentication)
 
-React 19, Vite, Tailwind CSS, React Router, Leaflet with OpenStreetMap tiles, and Recharts.
+## Run locally
 
-## Run it
-
-Needs Node.js 20.19 or newer. There is nothing to configure: no server, database or environment variables.
+Requires Node.js 20.19 or newer.
 
 ```bash
 npm install
 npm run dev
 ```
 
-`npm run build` writes the production files to `dist`.
+`npm run build` compiles the production bundle to `dist`.
 
 ## Deploy
 
-The site is static. On Vercel, import the repository and keep the Vite preset. `vercel.json` sends every path to `index.html`, so refreshing an inner page works.
+Configured for Vercel with the Vite preset. `vercel.json` rewrites all routes to `index.html` for client-side routing.
