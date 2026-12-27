@@ -21,10 +21,12 @@ Hamaad is a **Full Stack** delivery management platform for a local courier comp
 
 Anyone can look up a waybill at `/track`.
 
-## Architecture & Demo Mode
+## About This Repository (Public Demo)
 
-- **Backend:** Firebase (Cloud Firestore for real-time shipment statuses, couriers, zones, and merchant accounts, plus Firebase Authentication for role-based access between operations staff and merchants).
-- **Live Demo Sandbox:** The public preview uses isolated sample data stored locally in your browser with a quick switcher between the operations dashboard and merchant portal so visitors can explore both sides without signing in. Use **إعادة ضبط التجربة** in the top bar to reset the demo data.
+> **Note:** This repository hosts the **public interactive frontend demo** (sandboxed with `localStorage`) built to showcase the UI and workflows. The **production full-stack codebase** with the **Firebase backend** (Cloud Firestore & Firebase Authentication) is **private under client ownership**.
+
+- **Production Backend:** Firebase (Cloud Firestore for real-time shipment statuses, couriers, zones, and merchant accounts, plus Firebase Authentication for role-based access between operations staff and merchants).
+- **Live Demo Sandbox:** Uses isolated sample data stored locally in your browser with a quick switcher between the operations dashboard and merchant portal so visitors can explore both sides without signing in. Use **إعادة ضبط التجربة** in the top bar to reset the demo data.
 
 ## Tech Stack
 
